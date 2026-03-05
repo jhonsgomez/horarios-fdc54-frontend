@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-uts-50: #f7fce8;
+  --color-uts-100: #eff9d1;
+  --color-uts-200: #e3f5ab;
+  --color-uts-300: #c9d130;
+  --color-uts-400: #8fa31e;
+  --color-uts-500: #556b2f;
+  --color-uts-600: #495c28;
+  --color-uts-700: #3d4d21;
+  --color-uts-800: #313e1a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button, a {
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
